@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Kreimann CV</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.45;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            font-size: 11pt;
+            max-width: 210mm;
+            min-height: 297mm;
+            box-sizing: border-box;
+            background: #fff;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 24px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 14px;
+        }
+
+        .name {
+            font-size: 24pt;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+
+        .contact-info {
+            font-size: 10pt;
+            line-height: 1.4;
+        }
+
+        .section {
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            background-color: #ecf0f1;
+            padding: 4px 6px;
+            border-radius: 4px;
+        }
+
+        .subsection-title {
+            font-weight: bold;
+            margin-top: 8px;
+            margin-bottom: 4px;
+        }
+
+        .education-item, .experience-item {
+            margin-bottom: 10px;
+        }
+
+        .role-line {
+            font-weight: bold;
+        }
+
+        .date {
+            font-weight: bold;
+        }
+
+        .institution {
+            font-style: italic;
+        }
+
+        ul {
+            margin: 5px 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .profile {
+            text-align: justify;
+        }
+
+        .export-buttons {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            gap: 10px;
+        }
+
+        .export-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .export-btn:hover {
+            background: #2980b9;
+        }
+
+        .export-btn.word {
+            background: #2c5530;
+        }
+
+        .export-btn.word:hover {
+            background: #1e3d21;
+        }
+
+        @media print {
+            .export-buttons {
+                display: none;
+            }
+            body {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="export-buttons">
+        <button class="export-btn" onclick="exportToPDF()">PDF</button>
+        <button class="export-btn word" onclick="exportToWord()">Word</button>
+    </div>
+
+    <div class="header">
+        <div class="name">Alex Kreimann</div>
+        <div class="contact-info">
+            Telefon: +372 5889 2883<br>
+            E-mail: alex@hkhk.edu.ee<br>
+            Asukoht: Tallinn, Eesti<br>
+            LinkedIn: <a href="https://www.linkedin.com/in/alex-kreimann-02a836368" style="color:#2c3e50;">linkedin.com/in/alex-kreimann</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Profiil</div>
+        <div class="profile">
+            Õpin Haapsalu Kutsehariduskeskuses IT-süsteemide nooremspetsialisti erialal ning otsin võimalust töötada või praktiseerida IT klienditoe, tööjaamade halduse või süsteemiadministreerimise valdkonnas. Mul on praktiline kogemus kasutajatoe, tööjaamade seadistamise ja tarkvara paigaldamisega ning huvi Linuxi, Windowsi, süsteemide monitoorimise ja töökindluse vastu.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Töökogemus / Praktika</div>
+        <div class="experience-item">
+            <div class="role-line">IT klienditoe praktikant</div>
+            <span class="date">10.2025 - 12.2025</span> | <span class="institution">Sihtasutus Haapsalu Neuroloogiline Rehabilitatsioonikeskus</span><br>
+            Haapsalu
+            <ul>
+                <li>Aitasin kasutajaid igapäevaste IT-murede lahendamisel ja tööjaamade kasutamise toetamisel.</li>
+                <li>Seadistasin ja hooldasin arvuteid ning lisaseadmeid vastavalt juhendajate juhistele.</li>
+                <li>Paigaldasin ja uuendasin tööks vajalikke programme ning kontrollisin seadmete töökorras olekut.</li>
+                <li>Toetasin töökohtade ettevalmistamist kasutajatele, sh põhisätete kontrolli ja seadmete valmisolekut.</li>
+                <li>Dokumenteerisin lihtsamaid juhtumeid ja andsin keerulisemad probleemid edasi IT-spetsialistidele.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Haridus</div>
+        <div class="education-item">
+            <span class="date">2024 - praegu</span> | <span class="institution">Haapsalu Kutsehariduskeskus</span><br>
+            IT-süsteemide nooremspetsialist
+        </div>
+        <div class="education-item">
+            <span class="date">2018 - 2023</span> | <span class="institution">Tallinna Konstantin Pätsi Vabaõhukool</span><br>
+            Keskharidus
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Teadmised ja oskused</div>
+        <div class="subsection-title">Tehnilised oskused:</div>
+        <ul>
+            <li>Windowsi operatsioonisüsteemide paigaldamine ja haldamine</li>
+            <li>Linuxi paigaldamine ja põhihaldus</li>
+            <li>Tööjaamade, serverite ja lisaseadmete seadistamine ning hooldus</li>
+            <li>Süsteemide monitooringu põhiteadmised (Zabbix testkeskkonnas)</li>
+            <li>Arvutivõrkude ja võrguseadmete põhiteadmised</li>
+            <li>IT-riistvara paigaldamine ja diagnostika</li>
+            <li>MS Office 365 ja muu kontoritarkvara</li>
+            <li>Algteadmised andmebaasidest</li>
+            <li>GitHub ja versioonihalduse alused</li>
+            <li>HTML, CSS ja Bootstrap</li>
+        </ul>
+
+        <div class="subsection-title">Keeled:</div>
+        <ul>
+            <li>Eesti keel - emakeel</li>
+            <li>Inglise keel - kesktase</li>
+        </ul>
+
+        <div class="subsection-title">Muud oskused:</div>
+        <ul>
+            <li>Hea suhtlemisoskus ja valmisolek klienditoeks</li>
+            <li>Hoolikas ja süstemaatiline tööstiil</li>
+            <li>Tähelepanelikkus detailide suhtes</li>
+            <li>Hea õppimisvõime ja huvi enesearendamise vastu</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projektid ja enesearendamine</div>
+        <div class="subsection-title">Koolitused ja kursused:</div>
+        <ul>
+            <li>Linuxi administratsiooni koolitused</li>
+            <li>CBT Nuggets Windows Server Administration</li>
+            <li>Zabbixi monitoorimise põhikursus</li>
+            <li>Udemy kursused: Linux, FlutterFlow</li>
+        </ul>
+
+        <div class="subsection-title">Kodus katsetatud süsteemid ja projektid:</div>
+        <ul>
+            <li>Ubuntu serveri paigaldamine ja seadistamine VirtualBoxi keskkonnas</li>
+            <li>Apache veebiserveri loomine ja haldamine</li>
+            <li>Koduvõrgu seadistamine ja turvalisuse põhialuste katsetamine</li>
+            <li>SSH ühenduste seadistamine ja kasutamine</li>
+            <li>FTP ja SFTP failiserverite loomise põhialused</li>
+        </ul>
+    </div>
+
+    <script>
+        function exportToPDF() {
+            const buttons = document.querySelector('.export-buttons');
+            buttons.style.display = 'none';
+            window.print();
+            setTimeout(() => {
+                buttons.style.display = 'flex';
+            }, 1000);
+        }
+
+        function exportToWord() {
+            const htmlContent = `<!DOCTYPE html><html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'><head><meta charset='utf-8'><title>Alex Kreimann CV</title><style>body {font-family: Arial, sans-serif; line-height: 1.45; margin: 2cm; font-size: 11pt;} .header {text-align: center; margin-bottom: 25px; border-bottom: 2px solid #333; padding-bottom: 15px;} .name {font-size: 18pt; font-weight: bold; margin-bottom: 8px;} .contact-info {font-size: 10pt; line-height: 1.3;} .section {margin-bottom: 18px;} .section-title {font-size: 12pt; font-weight: bold; text-transform: uppercase; margin-bottom: 8px; border-bottom: 1px solid #999; padding-bottom: 3px;} .subsection-title {font-weight: bold; margin-top: 8px; margin-bottom: 4px;} ul {margin: 5px 0; padding-left: 18px;} li {margin-bottom: 2px;} .date, .role-line {font-weight: bold;} .institution {font-style: italic;}</style></head><body>${document.querySelector('body').innerHTML.replace(/<div class="export-buttons">.*?<\/div>/s, '')}</body></html>`;
+            const blob = new Blob([htmlContent], {type: 'application/msword'});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Alex_Kreimann_CV.doc';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
